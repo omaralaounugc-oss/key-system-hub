@@ -1,4 +1,4 @@
-{
+  /* Ambient backdrop */ {
   "version": 2,
   "builds": [
     { "src": "sw.js", "use": "@vercel/static" },
